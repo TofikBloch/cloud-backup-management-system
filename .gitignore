@@ -1,0 +1,4 @@
+logs/
+compressed/
+.aws/
+*.log
